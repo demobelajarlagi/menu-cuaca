@@ -1,0 +1,32 @@
+:root { --bg:#fff7ec; --ink:#3b2417; --aksen:#c8641c; --kartu:#fff; --garis:#ecd9c2; }
+body[data-cuaca="hujan"], body[data-cuaca="badai"] { --bg:#e9eef3; --aksen:#3b6a8f; }
+body[data-cuaca="dingin"] { --bg:#eef0f6; --aksen:#5b5ea6; }
+body[data-cuaca="panas"], body[data-cuaca="cerah"] { --bg:#fff4dc; --aksen:#d9480f; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--ink); transition:background .4s; line-height:1.5; }
+header, main, footer { max-width:960px; margin:0 auto; padding:1rem; }
+header h1 { margin:.5rem 0 0; font-size:2rem; }
+header p { margin:0; opacity:.75; }
+.cuaca { background:var(--kartu); border:1px solid var(--garis); border-radius:16px; padding:1rem 1.25rem; display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
+#cuaca-emoji { font-size:3rem; }
+#cuaca-label { font-size:1.3rem; font-weight:700; }
+#cuaca-info, #cuaca-catatan { font-size:.9rem; opacity:.8; }
+.cuaca > div { flex:1; min-width:200px; }
+button { font:inherit; cursor:pointer; border:1px solid var(--garis); background:var(--kartu); color:inherit; border-radius:999px; padding:.4rem .9rem; }
+button[aria-pressed="true"] { background:var(--aksen); color:#fff; border-color:var(--aksen); }
+#pilih-cuaca { display:flex; gap:.5rem; flex-wrap:wrap; margin:.75rem 0 1.5rem; }
+h2 { margin:1.5rem 0 .75rem; }
+#rekomendasi { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+.kartu { position:relative; background:var(--kartu); border:1px solid var(--garis); border-radius:16px; padding:1.25rem; box-shadow:0 2px 8px rgba(0,0,0,.05); }
+.kartu .no { position:absolute; top:.75rem; right:.9rem; background:var(--aksen); color:#fff; width:1.8rem; height:1.8rem; border-radius:50%; display:grid; place-items:center; font-weight:700; }
+.kartu .emoji { font-size:2.5rem; }
+.kartu h3 { margin:.25rem 0 0; }
+.kartu .kat { font-size:.8rem; text-transform:uppercase; letter-spacing:.05em; color:var(--aksen); margin:0 0 .5rem; }
+.kartu p { margin:.25rem 0; }
+.harga { font-weight:700; margin-top:.75rem !important; }
+details { margin-top:2rem; background:var(--kartu); border:1px solid var(--garis); border-radius:16px; padding:1rem 1.25rem; }
+summary { cursor:pointer; font-weight:700; }
+#semua-menu ul { list-style:none; padding:0; margin:0 0 1rem; }
+#semua-menu li { display:flex; justify-content:space-between; gap:1rem; padding:.25rem 0; border-bottom:1px dashed var(--garis); }
+#semua-menu h3 { margin:1rem 0 .25rem; color:var(--aksen); }
+footer { font-size:.8rem; opacity:.6; text-align:center; }
